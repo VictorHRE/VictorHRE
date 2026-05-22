@@ -16,4 +16,4 @@ I don't just write code; I build systems that make things run smoother, faster, 
 * **The "Extra Mile":** Prompt Engineering, WhatsApp Cloud API, RESTful APIs.
 
 ---
-💡 *"First, solve the problem. Then, write the code." – John Johnson* 📫 **Want to talk about .NET architectures, AI integration, or retail tech?** Feel free to explore my repos or reach out!
+Feel free to explore my repos or reach out!
